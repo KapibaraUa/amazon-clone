@@ -4,7 +4,7 @@ export default class CategoryApi {
     static #cache: ICategory[] | null = null;
 
     static getAll(): Promise<ICategory[]> {
-        return new Promise<ICategory[]>( (resolve, reject) => {
+        return new Promise<ICategory[]>( (resolve) => {
             if(CategoryApi.#cache != null) {
                 resolve(CategoryApi.#cache);
             }
@@ -106,6 +106,96 @@ const categories: ICategory[] = [
                 imageUrl: "/mock/3-4.jpg",
                 subtitle: "Smart Home",
                 href: "smart-home"
+            }
+        ]
+    },
+    {
+        id: "4",
+        title: "Apparel under $25",
+        items: [
+            {
+                id: "4-1",
+                imageUrl: "/mock/4-1.jpg",
+                subtitle: "Women",
+                href: "women"
+            },
+            {
+                id: "4-2",
+                imageUrl: "/mock/4-2.jpg",
+                subtitle: "Men",
+                href: "men"
+            },
+            {
+                id: "4-3",
+                imageUrl: "/mock/4-3.jpg",
+                subtitle: "Girls",
+                href: "girls"
+            },
+            {
+                id: "4-4",
+                imageUrl: "/mock/4-4.jpg",
+                subtitle: "Boys",
+                href: "boys"
+            }
+        ]
+    },
+    {
+        id: "5",
+        title: "Shop Christmas picks",
+        items: [
+            {
+                id: "5-1",
+                imageUrl: "/mock/5-1.jpg",
+                subtitle: "Décor",
+                href: "decor"
+            },
+            {
+                id: "5-2",
+                imageUrl: "/mock/5-2.jpg",
+                subtitle: "Cards & giftwrap",
+                href: "cards-giftwrap"
+            },
+            {
+                id: "5-3",
+                imageUrl: "/mock/5-3.jpg",
+                subtitle: "Hosting",
+                href: "hosting"
+            },
+            {
+                id: "5-4",
+                imageUrl: "/mock/5-4.jpg",
+                subtitle: "Crafts & puzzles",
+                href: "crafts-puzzles"
+            }
+        ]
+    },
+    {
+        id: "6",
+        title: "Shop holiday gift wrap",
+        items: [
+            {
+                id: "6-1",
+                imageUrl: "/mock/6-1.jpg",
+                subtitle: "Greeting cards",
+                href: "greeting-cards"
+            },
+            {
+                id: "6-2",
+                imageUrl: "/mock/6-2.jpg",
+                subtitle: "Wrapping paper",
+                href: "wrapping-paper"
+            },
+            {
+                id: "6-3",
+                imageUrl: "/mock/6-3.jpg",
+                subtitle: "Gift boxes",
+                href: "gift-boxes"
+            },
+            {
+                id: "6-4",
+                imageUrl: "/mock/6-4.jpg",
+                subtitle: "Gift tags",
+                href: "gift-tags"
             }
         ]
     }
